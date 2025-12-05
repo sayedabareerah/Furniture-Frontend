@@ -1,0 +1,112 @@
+/* globals.css - Dads Furniture classic wooden theme */
+
+/* reset */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Georgia, "Times New Roman", serif;background:#fbf8f3;color:#2b2b2b}
+
+/* palette */
+:root{
+  --wood-50:#fbf6f1;
+  --wood-100:#f6efe6;
+  --wood-200:#ecdcc7;
+  --wood-300:#d8bda0;
+  --wood-400:#b98f5d;
+  --wood-500:#9a6f3a;
+  --accent:#6b4f2a;
+  --muted:#6b6b6b;
+  --card:#fffdf9;
+  --radius:12px;
+  --shadow: 0 14px 30px rgba(35,24,12,0.08);
+}
+
+/* header */
+.df-header{background:linear-gradient(90deg,var(--wood-50),#fff);border-bottom:1px solid rgba(155,137,119,0.12);position:sticky;top:0;z-index:30}
+.df-header-inner{max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.df-brand{display:flex;align-items:center; justify-content:flex-end; gap:12px}
+.df-logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--wood-400),var(--wood-300));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.df-title{font-weight:700;font-size:1.05rem}
+.df-sub{font-size:0.8rem;color:var(--muted)}
+
+/* nav */
+/* FIX NAVBAR HIDING LAST ITEMS */
+.df-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;   /* gives spacing between links */
+  flex-wrap: nowrap;
+}
+
+.df-link {
+  color: var(--wood-900);   /* visible dark brown */
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+}
+
+.df-link:hover {
+  color: var(--wood-600);
+  transform: translateY(-2px);
+}
+
+/* SPECIAL STYLING FOR ADMIN BUTTON */
+.df-admin-btn {
+  background: var(--wood-700);
+  color: white !important;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.df-admin-btn:hover {
+  background: var(--wood-800);
+}
+
+
+/* page layout */
+.page{max-width:1100px;margin:2rem auto;padding:0 1rem}
+.page-header{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1.2rem}
+.page-title{font-family:Georgia, "Times New Roman", serif;font-size:1.8rem}
+.page-sub{color:var(--muted)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:1.4rem;align-items:center;background:linear-gradient(180deg,var(--wood-50),#fff);padding:1.4rem;border-radius:14px;border:1px solid rgba(155,137,119,0.06)}
+.hero-left{padding:0 0.6rem}
+.hero-cta{display:flex;gap:.6rem;margin-top:0.8rem}
+
+/* product grid */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.product-card{background:var(--card);border-radius:12px;padding:12px;border:1px solid rgba(155,137,119,0.06);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem}
+.product-image{height:220px;background:linear-gradient(180deg,#fff,#fbf8f3);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.product-image img{width:100%;height:100%;object-fit:contain;display:block}
+.product-name{font-weight:700}
+.product-price{color:var(--wood-500);font-weight:700}
+
+/* product detail */
+.product-detail-layout{display:grid;grid-template-columns:1fr 420px;gap:1.2rem}
+.product-detail-image{background:linear-gradient(180deg,#fff,#fbf8f3);border-radius:12px;padding:12px;box-shadow:var(--shadow);overflow:hidden}
+.product-detail-image img{width:100%;height:auto;object-fit:contain;display:block}
+
+/* thumbs and modal */
+.product-thumbs-row{display:flex;gap:.5rem;margin-top:.6rem}
+.product-thumb{width:64px;height:64px;border-radius:8px;overflow:hidden;border:2px solid transparent}
+.product-thumb img{width:100%;height:100%;object-fit:cover}
+
+/* cart & checkout */
+.cart-card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid rgba(155,137,119,0.06);box-shadow:var(--shadow)}
+.form-field{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(155,137,119,0.12);font-size:0.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.6rem 1rem;border-radius:999px;border:none;cursor:pointer}
+.btn-primary{background:linear-gradient(135deg,var(--wood-400),var(--wood-500));color:#fff;box-shadow:var(--shadow)}
+.btn-outline{border:1px solid var(--wood-300);background:transparent;color:var(--accent)}
+
+/* admin cards */
+.admin-card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid rgba(155,137,119,0.06);box-shadow:var(--shadow);margin-bottom:1rem}
+
+/* footer */
+.df-footer{margin-top:2rem;border-top:1px solid rgba(155,137,119,0.06);padding:1rem 0;background:linear-gradient(180deg,#fff,var(--wood-50))}
+.df-footer-inner{max-width:1100px;margin:0 auto;padding:0 1rem;display:flex;justify-content:space-between;color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero, .product-detail-layout{grid-template-columns:1fr}
+  .df-nav{display:none}
+}
